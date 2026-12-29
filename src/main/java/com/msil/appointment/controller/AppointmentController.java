@@ -56,6 +56,8 @@ public class AppointmentController {
     public AppointmentResponse assignDriver(@PathVariable UUID id,
             @Valid @RequestBody AssignDriverRequest request) {
         return service.assignDriver(id, request);
+
+        //testing purpose
     }
 
     @Operation(summary = "Delete an appointment")
